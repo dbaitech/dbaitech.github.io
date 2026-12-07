@@ -8,9 +8,7 @@ category: Web Dev
 related_publications: false
 ---
 
-*Still in development* 
-
-I'm developing a Next.js family tree template using the <a href="https://balkan.app/FamilyTreeJS">Balkan Family Tree library</a>. Designed with a clean aesthetic, it gives each family member a dedicated detail page that opens when selected.
+I've developed a Next.js family tree template using the <a href="https://balkan.app/FamilyTreeJS">Balkan Family Tree library</a>. Designed with a clean aesthetic, it gives each family member a dedicated detail page that opens when selected.
 
 Family data can be loaded directly from a JSON file or connected to a PostgreSQL database. The database structure uses modular tables to separate individuals from their relationships, which the application dynamically combines for rendering.
 

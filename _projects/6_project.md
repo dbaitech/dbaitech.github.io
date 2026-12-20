@@ -1,9 +1,9 @@
 ---
 layout: page
 title: Analysis of TF binding predictions
-description: Distillation and implementation of a paper
-img: assets\img\AF3_prediction.png
-importance: 1
+description: 
+img: assets/img/AF3_prediction.png
+importance: 2
 category: Computational Biology
 related_publications: true
 ---

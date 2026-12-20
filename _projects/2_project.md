@@ -3,7 +3,7 @@ layout: page
 title: CS Academy - Bioinformatics
 description: Using Python to analyze DNA
 img: assets/img/dna.png
-importance: 1
+importance: 3
 category: Computational Biology
 related_publications: false
 ---

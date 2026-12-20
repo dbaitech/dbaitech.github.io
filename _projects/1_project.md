@@ -3,7 +3,7 @@ layout: page
 title: A Scalable Framework for Neuronal Networks
 description: Enables the simulation of customizable neuronal networks
 img: assets/img/brain.jpg
-importance: 1
+importance: 2
 category: Computational Biology
 related_publications: true
 ---

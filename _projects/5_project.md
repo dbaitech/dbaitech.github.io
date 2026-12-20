@@ -10,7 +10,7 @@ related_publications: false
 
 I've developed a Next.js family tree template using the <a href="https://balkan.app/FamilyTreeJS">Balkan Family Tree library</a>. Designed with a clean aesthetic, it gives each family member a dedicated detail page that opens when selected.
 
-Family data can be loaded directly from a JSON file or connected to a PostgreSQL database. The database structure uses modular tables to separate individuals from their relationships, which the application dynamically combines for rendering.
+Family data can be loaded directly from a JSON, Excel file or connected to a PostgreSQL database.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -21,7 +21,7 @@ Family data can be loaded directly from a JSON file or connected to a PostgreSQL
     </div>
 </div>
 
-Code available at: 
+Feel free to fork the repo and follow the instructions to create your own family tree website!
 
 {% assign repo = site.data.repositories.github_repos[5] %}
 {% if repo %}

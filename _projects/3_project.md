@@ -3,7 +3,7 @@ layout: page
 title: Evolutionary Game Theory
 description: Distillation and implementation of a paper
 img: assets/img/evolution.jpg
-importance: 1
+importance: 4
 category: Computational Biology
 related_publications: true
 ---

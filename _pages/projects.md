@@ -2,7 +2,7 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: Some fun projects centered around topics ranging from neural networks to game theory to cryptography.
+description: Some fun projects centered around topics ranging from computational imaging to bioinformatics to neural networks to game theory to cryptography.
 nav: true
 nav_order: 3
 display_categories: [Computational Biology, Cryptography, Web Dev]
